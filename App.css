@@ -1,0 +1,17 @@
+:root {
+  --palmpay-purple: #6200ee; /* Primary Brand Color */
+  --palmpay-yellow: #ffbb00; /* Accent Color for Buttons */
+  --palmpay-bg-light: #f8f9fa;
+}
+
+.btn-palmpay {
+  background-color: var(--palmpay-purple);
+  color: white;
+  border-radius: 8px;
+  padding: 10px 24px;
+}
+
+.btn-palmpay:hover {
+  background-color: #4b00b8;
+  color: white;
+}
